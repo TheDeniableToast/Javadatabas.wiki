@@ -3,3 +3,6 @@ Idag har jag gjort min planering för de kommande 4 veckorna. Jag anser att jag 
 
 Lektion 26/1 - 2021
 Idag har jag bara hunnit skapat en Javaklass eftersom att jag fick lite strul med IntelliJ. Allt är löst nu.
+
+Lektion 1/2 - 2021
+Idag har jag börjat importera min databas in i mitt projekt. Jag har inte hunnit mycket mer.

@@ -9,3 +9,6 @@ Idag har jag börjat importera min databas in i mitt projekt. Jag har inte hunni
 
 Lektion 2/2 - 2021
 Idag har jag importerat min databas till mitt javaprojekt och nästa gång ska jag börja med att göra en GUI-form.
+
+Lektion 9/2 - 2021
+Idag har jag gjort en java-viewform som ska vara front-end för projektet.

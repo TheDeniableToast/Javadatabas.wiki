@@ -12,3 +12,6 @@ Idag har jag importerat min databas till mitt javaprojekt och nästa gång ska j
 
 Lektion 9/2 - 2021
 Idag har jag gjort en java-viewform som ska vara front-end för projektet.
+
+Lektion 15/2 - 2021
+Idag har jag ändrat min DatabasImport klass från att vara en main till att inte vara en main. Jag har också ändrat delarna av min viewform till att bli objekt.

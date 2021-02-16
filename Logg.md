@@ -15,3 +15,6 @@ Idag har jag gjort en java-viewform som ska vara front-end för projektet.
 
 Lektion 15/2 - 2021
 Idag har jag ändrat min DatabasImport klass från att vara en main till att inte vara en main. Jag har också ändrat delarna av min viewform till att bli objekt.
+
+Lektion 16/2 - 2021
+Idag har jag importerat mina storybitar så att de syns i min gui. Jag har börjat göra samma sak med mina choices men jag är inte klar med det.

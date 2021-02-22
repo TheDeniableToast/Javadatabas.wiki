@@ -18,3 +18,6 @@ Idag har jag ändrat min DatabasImport klass från att vara en main till att int
 
 Lektion 16/2 - 2021
 Idag har jag importerat mina storybitar så att de syns i min gui. Jag har börjat göra samma sak med mina choices men jag är inte klar med det.
+
+Lektion 22/2 - 2021
+Idag har jag importerat mina storyval så att de syns i min gui. Det står dock fel val eftersom att det finns flera val med samma story_id. Jag behöver hitta något sätt att lösa problemet.
